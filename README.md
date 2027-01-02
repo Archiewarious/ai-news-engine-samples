@@ -10,4 +10,4 @@ Comments and messages are translated from Russian. The samples need the rest of 
 
 ## License
 
-Free for any noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE): use it, change it, share it. For commercial use, [open an issue](../../issues) to agree on terms.
+[MIT](LICENSE)
